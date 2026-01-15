@@ -30,3 +30,5 @@ public class Two_Sum {
 }
 
 }
+
+//Time Complexity of O(n) and Space Complexity of O(n)
